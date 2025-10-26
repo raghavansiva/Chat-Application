@@ -1,0 +1,23 @@
+/*
+
+Custom CSS for the Messenger UI to enhance the look beyond Tailwind defaults.
+*/
+
+/* Custom Scrollbar for Chat Window */
+.chat-messages::-webkit-scrollbar {
+width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+background-color: rgba(0, 0, 0, 0.2);
+border-radius: 3px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+background: transparent;
+}
+
+/* Ensure background color is visible for the main container */
+body {
+background-color: #f7f9fc;
+}
